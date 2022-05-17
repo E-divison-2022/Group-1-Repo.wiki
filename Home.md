@@ -5,7 +5,7 @@
 Staff Incharge: DR SUJATA PATIL
 |NAME| HOBBIES| PHOTO|
 |----|--------|------|
-|DR.Sujata Patil|Reading,playing <br>chess,programming,<br>cooking||
+|DR.Sujata Patil|Reading,playing <br>chess,programming,<br>cooking|<img src="https://github.com/E-divison-2022/Group-1-Repo/blob/main/657e8f4b-6eff-4e2f-ba27-2195dcc8af1c.jpg" width="200" height="200">|
 
 
 |Sr.no| Name | Branch | Address | Hobbies | Photo |
