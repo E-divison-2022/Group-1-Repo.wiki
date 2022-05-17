@@ -3,7 +3,9 @@
 
 ### Welcome to the KLE E1- ENGINEERING EXPLORATION
 Staff Incharge: DR SUJATA PATIL
-
+|NAME| HOBBIES| PHOTO|
+|----|--------|------|
+|DR.Sujata Patil|Reading,playing <br>chess,programming,<br>cooking||
 |Sr.no| Name | Branch | Address | Hobbies | Photo |
 |-----|------|--------|---------|---------|-------|
 |1.|Chandan Satwani| Computer Science| Hno9 Market place camp Belgaum | Coding <br> Inventing |<img src="https://github.com/E-divison-2022/Group-1-Repo/blob/main/chandan.jpg" width="150" height="250">|
