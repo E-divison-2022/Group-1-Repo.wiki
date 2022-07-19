@@ -11,7 +11,7 @@ Factor of safety(FOS)=1.2<br>
 ### Torque calculation of servo motor
 T=mxgxh           (T=2.5kg/cm)<br>
 2.5=0.3x9.8xh                  (m=300g=0.3kg including factor of safety)<br>
-h=0.85cm# 
+h=0.85cm
                 
 
 
